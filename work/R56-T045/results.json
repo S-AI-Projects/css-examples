@@ -1,0 +1,104 @@
+{
+  "task": "R56-T045",
+  "result": "passed",
+  "versions": {
+    "node": "v24.7.0",
+    "playwright": "1.65.1",
+    "browser": "144.0.7559.97"
+  },
+  "inputs": {
+    "viewport": "1280x800",
+    "deviceScaleFactor": 1,
+    "locale": "en-US",
+    "timezone": "UTC",
+    "colorScheme": "light",
+    "reducedMotion": "reduce",
+    "fixtures": {
+      "imageSha256": "e9dfd4d42a8631a10454b25fd1204cdc5cd54c8089d553d358b1c65bdf0a6723",
+      "fontSha256": "e7fa4998a08a6f709ea4818b651e828839f1cb15f0f1c5172e2b1c862aa59b37"
+    },
+    "contexts": 2
+  },
+  "expected": {
+    "viewport": "1280x800",
+    "imageSha256": "e9dfd4d42a8631a10454b25fd1204cdc5cd54c8089d553d358b1c65bdf0a6723",
+    "fontSha256": "e7fa4998a08a6f709ea4818b651e828839f1cb15f0f1c5172e2b1c862aa59b37",
+    "imageAlt": "star",
+    "previewImageSize": {
+      "width": 60,
+      "height": 57
+    },
+    "reset": "restore original HTML and CSS values"
+  },
+  "actual": {
+    "snapshots": [
+      {
+        "title": "Backgrounds and Borders: logical values",
+        "content": "This box uses logical properties. The star image has been floated inline-start, it also has a margin on the inline-end and block-end.",
+        "imageAlt": "star",
+        "imageComplete": true,
+        "imageSize": {
+          "width": 60,
+          "height": 57
+        },
+        "imageBox": {
+          "x": 31.59375,
+          "y": 31.59375,
+          "width": 60,
+          "height": 57
+        },
+        "bodyFont": "\"Course Fixture\", serif",
+        "fontLoaded": true,
+        "resetValue": "Reset",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "documentWidth": 1280
+      },
+      {
+        "title": "Backgrounds and Borders: logical values",
+        "content": "This box uses logical properties. The star image has been floated inline-start, it also has a margin on the inline-end and block-end.",
+        "imageAlt": "star",
+        "imageComplete": true,
+        "imageSize": {
+          "width": 60,
+          "height": 57
+        },
+        "imageBox": {
+          "x": 31.59375,
+          "y": 31.59375,
+          "width": 60,
+          "height": 57
+        },
+        "bodyFont": "\"Course Fixture\", serif",
+        "fontLoaded": true,
+        "resetValue": "Reset",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "documentWidth": 1280
+      }
+    ],
+    "imageResponses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "fontResponses": [
+      200,
+      200
+    ],
+    "externalRequests": [],
+    "failedRequests": [],
+    "pageErrors": []
+  },
+  "screenshots": [
+    "context-1.png",
+    "context-2.png"
+  ]
+}
