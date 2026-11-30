@@ -1,0 +1,26 @@
+{
+  "task": "R56-T043",
+  "result": "passed",
+  "versions": {
+    "node": "v24.7.0",
+    "playwright": "1.65.1",
+    "browser": "144.0.7559.97"
+  },
+  "inputs": {
+    "viewport": "1280x800",
+    "fixture": "abort balloons.jpg, then restore the local request"
+  },
+  "expected": {
+    "fallbackColor": "rgb(231, 243, 255)",
+    "readableFallback": "The balloon image is decorative. If it cannot load, the light blue box remains as a fallback.",
+    "restoredAssetStatus": 200
+  },
+  "actual": {
+    "failedAssetObserved": true,
+    "fallbackVisible": true,
+    "fallbackText": "The balloon image is decorative. If it cannot load, the light blue box remains as a fallback.",
+    "fallbackColor": "rgb(231, 243, 255)",
+    "restoredAssetStatus": 200,
+    "pageErrors": []
+  }
+}
