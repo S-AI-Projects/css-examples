@@ -1,0 +1,85 @@
+{
+  "task": "R56-T042",
+  "result": "passed",
+  "versions": {
+    "node": "v24.7.0",
+    "playwright": "1.65.1",
+    "browser": "144.0.7559.97"
+  },
+  "inputs": {
+    "viewports": [
+      "360x800",
+      "1280x800"
+    ],
+    "deviceScaleFactor": 1
+  },
+  "expected": {
+    "widths": [
+      360,
+      1280
+    ],
+    "contentOrder": [
+      "One November night",
+      "Before that night"
+    ],
+    "horizontalOverflow": false,
+    "controls": 0
+  },
+  "actual": [
+    {
+      "viewportWidth": 360,
+      "documentWidth": 360,
+      "bodyWidth": 344,
+      "text": [
+        "One November night in the year 1782, so the story runs, two brothers sat over their winter fire in the little French town of Annonay, watching the grey smoke-wreaths from the hearth curl up the wide chimney. Their names were Stephen and Joseph Montgolfier, they were papermakers by trade, and were noted as possessing thoughtful minds and a deep interest in all scientific knowledge and new discovery.",
+        "Before that night—a memorable night, as it was to prove—hundreds of millions of people had watched the rising smoke-wreaths of their fires without drawing any special inspiration from the fact.”"
+      ],
+      "boxes": [
+        {
+          "left": 8,
+          "right": 352,
+          "width": 344,
+          "height": 162
+        },
+        {
+          "left": 8,
+          "right": 352,
+          "width": 344,
+          "height": 72
+        }
+      ],
+      "controls": 0,
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "viewportWidth": 1280,
+      "documentWidth": 1280,
+      "bodyWidth": 1264,
+      "text": [
+        "One November night in the year 1782, so the story runs, two brothers sat over their winter fire in the little French town of Annonay, watching the grey smoke-wreaths from the hearth curl up the wide chimney. Their names were Stephen and Joseph Montgolfier, they were papermakers by trade, and were noted as possessing thoughtful minds and a deep interest in all scientific knowledge and new discovery.",
+        "Before that night—a memorable night, as it was to prove—hundreds of millions of people had watched the rising smoke-wreaths of their fires without drawing any special inspiration from the fact.”"
+      ],
+      "boxes": [
+        {
+          "left": 8,
+          "right": 1272,
+          "width": 1264,
+          "height": 54
+        },
+        {
+          "left": 8,
+          "right": 1272,
+          "width": 1264,
+          "height": 18
+        }
+      ],
+      "controls": 0,
+      "color": "rgb(0, 0, 255)"
+    }
+  ],
+  "pageErrors": [],
+  "screenshots": [
+    "layout-360.png",
+    "layout-1280.png"
+  ]
+}
