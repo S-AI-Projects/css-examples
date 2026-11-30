@@ -89,6 +89,7 @@ try {
       await page.locator("#reset").click();
       assert.equal(await page.locator("textarea.playable-html").inputValue(), originalHTML);
       assert.equal(await page.locator("textarea.playable-css").inputValue(), originalCSS);
+      await page.locator(".preview img").evaluate((image) => image.decode());
 
       const snapshot = await page.evaluate(() => {
         const image = document.querySelector(".preview img");
