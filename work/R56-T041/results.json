@@ -1,0 +1,31 @@
+{
+  "task": "R56-T041",
+  "result": "passed",
+  "versions": {
+    "node": "v24.7.0",
+    "playwright": "1.65.1",
+    "browser": "144.0.7559.97"
+  },
+  "inputs": {
+    "viewport": "1280x800",
+    "keyboard": "Tab through controls; edit both fields; activate Reset with Space"
+  },
+  "expected": {
+    "tabOrder": [
+      "CSS example code",
+      "HTML example code",
+      "reset"
+    ],
+    "keyboardReset": "restore original editor values and preview"
+  },
+  "actual": {
+    "tabOrder": [
+      "CSS example code",
+      "HTML example code",
+      "reset"
+    ],
+    "resetRestoredBothFields": true,
+    "previewRestored": true,
+    "pageErrors": []
+  }
+}
