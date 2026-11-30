@@ -1,0 +1,27 @@
+{
+  "task": "R56-T044",
+  "result": "passed",
+  "versions": {
+    "node": "v24.7.0",
+    "playwright": "1.65.1",
+    "browser": "144.0.7559.97"
+  },
+  "inputs": {
+    "viewport": "1280x800",
+    "initialization": "load page, evaluate its initializer twice, edit HTML, then reset"
+  },
+  "expected": {
+    "inputUpdateMutations": 2,
+    "resetUpdateMutations": 2,
+    "previewContainers": 1,
+    "previewParagraphsAfterInput": 1
+  },
+  "actual": {
+    "initializerEvaluations": 3,
+    "inputMutationCount": 2,
+    "resetMutationCount": 2,
+    "previewContainers": 1,
+    "pageErrors": [],
+    "testObserverDisconnected": true
+  }
+}
